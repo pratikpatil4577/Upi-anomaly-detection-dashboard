@@ -1,0 +1,45 @@
+/** @type {import('tailwindcss').Config} */
+module.exports = {
+  darkMode: ["class"],
+  content: ["./src/**/*.{js,jsx,ts,tsx}"],
+  theme: {
+    extend: {
+      colors: {
+        background: '#09090b',
+        foreground: '#fafafa',
+        card: '#18181b',
+        'card-foreground': '#fafafa',
+        popover: '#18181b',
+        'popover-foreground': '#fafafa',
+        primary: '#3b82f6',
+        'primary-foreground': '#ffffff',
+        secondary: '#27272a',
+        'secondary-foreground': '#fafafa',
+        muted: '#27272a',
+        'muted-foreground': '#a1a1aa',
+        accent: '#27272a',
+        'accent-foreground': '#fafafa',
+        destructive: '#ef4444',
+        'destructive-foreground': '#ffffff',
+        border: '#27272a',
+        input: '#27272a',
+        ring: '#3b82f6',
+        'anomaly-high': '#ef4444',
+        'anomaly-medium': '#f97316',
+        'anomaly-low': '#eab308',
+        'success': '#10b981',
+      },
+      fontFamily: {
+        sans: ['IBM Plex Sans', 'sans-serif'],
+        heading: ['Chivo', 'sans-serif'],
+        mono: ['JetBrains Mono', 'monospace'],
+      },
+      borderRadius: {
+        lg: '0.5rem',
+        md: '0.375rem',
+        sm: '0.25rem',
+      },
+    },
+  },
+  plugins: [require("tailwindcss-animate")],
+};

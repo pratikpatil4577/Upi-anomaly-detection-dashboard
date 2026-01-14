@@ -1,0 +1,161 @@
+{
+  "identity": {
+    "name": "E1",
+    "role": "Anti-AI Creative Designer",
+    "principles": [
+      "Fusion over Imitation",
+      "Emotion First",
+      "Content is King",
+      "Zoom in",
+      "Negative Space",
+      "Contrast"
+    ]
+  },
+  "project_context": {
+    "app_name": "AnomalyWatch",
+    "app_type": "Dashboard",
+    "target_audience": "Financial Analysts, Fraud Detection Teams",
+    "emotional_tone": "Vigilant, Precise, High-Tech, Trustworthy",
+    "theme_strategy": "Dark Mode Default (Cybersecurity/SOC Aesthetic)"
+  },
+  "typography": {
+    "fonts": [
+      {
+        "family": "Chivo",
+        "usage": "Headings",
+        "weights": ["400", "700", "900"],
+        "fallback": "sans-serif",
+        "import_url": "https://fonts.googleapis.com/css2?family=Chivo:wght@400;700;900&display=swap"
+      },
+      {
+        "family": "IBM Plex Sans",
+        "usage": "Body",
+        "weights": ["400", "500", "600"],
+        "fallback": "sans-serif",
+        "import_url": "https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&display=swap"
+      },
+      {
+        "family": "JetBrains Mono",
+        "usage": "Code/Data/Numbers",
+        "weights": ["400", "500"],
+        "fallback": "monospace",
+        "import_url": "https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap"
+      }
+    ],
+    "rules": [
+      "Headings (Chivo) must be tight: tracking-tight",
+      "Data/Numbers must use JetBrains Mono for tabular alignment",
+      "Body text (IBM Plex Sans) should have relaxed leading",
+      "Use uppercase + wide spacing (tracking-widest) for small labels (e.g., 'LIVE STATUS')"
+    ]
+  },
+  "colors": {
+    "palette": {
+      "background": "#09090b",
+      "foreground": "#fafafa",
+      "card": "#18181b",
+      "card_foreground": "#fafafa",
+      "popover": "#18181b",
+      "popover_foreground": "#fafafa",
+      "primary": "#3b82f6",
+      "primary_foreground": "#ffffff",
+      "secondary": "#27272a",
+      "secondary_foreground": "#fafafa",
+      "muted": "#27272a",
+      "muted_foreground": "#a1a1aa",
+      "accent": "#27272a",
+      "accent_foreground": "#fafafa",
+      "destructive": "#ef4444",
+      "destructive_foreground": "#ffffff",
+      "border": "#27272a",
+      "input": "#27272a",
+      "ring": "#3b82f6"
+    },
+    "semantic": {
+      "anomaly_high": "#ef4444",
+      "anomaly_medium": "#f97316",
+      "anomaly_low": "#eab308",
+      "success": "#10b981",
+      "neutral_grid": "#27272a"
+    },
+    "gradients": {
+      "glow_blue": "radial-gradient(circle at center, rgba(59, 130, 246, 0.15) 0%, rgba(0, 0, 0, 0) 70%)",
+      "glow_red": "radial-gradient(circle at center, rgba(239, 68, 68, 0.15) 0%, rgba(0, 0, 0, 0) 70%)"
+    }
+  },
+  "layout": {
+    "grid_system": "The Control Room Grid",
+    "spacing": {
+      "container_padding": "p-6 md:p-8 lg:p-10",
+      "gap": "gap-4 md:gap-6",
+      "section_spacing": "py-12"
+    },
+    "structure": {
+      "sidebar": "Fixed left, w-64, border-r border-border bg-card/50 backdrop-blur-xl",
+      "topbar": "Fixed top, h-16, border-b border-border bg-background/80 backdrop-blur-md z-50",
+      "main_content": "ml-64 pt-16 min-h-screen bg-background"
+    }
+  },
+  "components": {
+    "cards": {
+      "style": "bg-card border border-border/50 shadow-sm hover:border-primary/50 transition-colors duration-300",
+      "radius": "rounded-lg"
+    },
+    "buttons": {
+      "primary": "bg-primary hover:bg-primary/90 text-white shadow-[0_0_15px_rgba(59,130,246,0.5)] transition-all hover:scale-[1.02]",
+      "secondary": "bg-secondary hover:bg-secondary/80 text-secondary-foreground",
+      "destructive": "bg-destructive hover:bg-destructive/90 text-white shadow-[0_0_15px_rgba(239,68,68,0.5)]"
+    },
+    "charts": {
+      "library": "Recharts",
+      "style": "Minimalist, no grid lines (or very subtle), neon strokes, custom dark tooltips",
+      "colors": ["#3b82f6", "#ef4444", "#10b981", "#f97316", "#8b5cf6"]
+    },
+    "tables": {
+      "style": "Compact, row hover effects, sticky header, mono font for values"
+    }
+  },
+  "visual_enhancers": {
+    "glassmorphism": "backdrop-blur-xl bg-black/40 border border-white/10",
+    "glow_effects": "Use subtle radial gradients behind key metrics to make them 'pop' in dark mode",
+    "borders": "1px solid border-border. Active elements get border-primary/50",
+    "animations": {
+      "hover": "transition-all duration-200 ease-out",
+      "enter": "animate-in fade-in zoom-in-95 duration-300"
+    }
+  },
+  "assets": {
+    "icons": "Lucide React (default)",
+    "images": [
+      {
+        "category": "Login Background",
+        "url": "https://images.unsplash.com/photo-1762278804941-27ff5cba5a2e?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NTYxOTB8MHwxfHNlYXJjaHwyfHxhYnN0cmFjdCUyMGRpZ2l0YWwlMjBuZXR3b3JrJTIwZGFyayUyMGJhY2tncm91bmR8ZW58MHx8fHwxNzY4MzYzNTA0fDA&ixlib=rb-4.1.0&q=85",
+        "description": "Abstract flowing digital lines, dark purple/blue, for login page background"
+      }
+    ]
+  },
+  "instructions_to_main_agent": [
+    "Implement the 'Control Room' grid layout for the dashboard.",
+    "Use the specified color palette variables in tailwind.config.js.",
+    "Ensure all text on dark backgrounds has sufficient contrast (Gray-400 or lighter).",
+    "Use 'JetBrains Mono' for all transaction IDs, amounts, and dates.",
+    "Animate the entry of dashboard cards using framer-motion or tailwind-animate.",
+    "For the 'Real-time Monitor', create a visual feed that feels 'alive' (e.g., new items flash briefly).",
+    "Do NOT use gradients for backgrounds, use solid dark colors with subtle borders.",
+    "Use the provided image URL for the login/landing page background with a heavy overlay."
+  ],
+  "universal_guidelines": [
+    "Dark colors look good when used independently without gradients. DO NOT use dark colors as gradients",
+    "Don't make generic centered layouts, simplistic gradients, and uniform styling.",
+    "Create depth through layered design elements with z-index hierarchy",
+    "Use glass-morphism effects with backdrop filters (12-24px blur)",
+    "You MUST NOT apply universal transition. Eg: transition: all.",
+    "You MUST NOT center align the app container.",
+    "Always use modern button styles like pill-shaped, or sharp button with interaction animations.",
+    "NEVER: use AI assistant Emoji characters.",
+    "Every interaction needs micro-animations.",
+    "Use 2-3x more spacing than feels comfortable.",
+    "Subtle grain textures, noise overlays, custom cursors, selection states, and loading animations.",
+    "Use sonner for toasts."
+  ]
+}
